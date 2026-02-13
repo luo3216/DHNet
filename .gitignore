@@ -1,1 +1,7 @@
-MSPCT1/data_utils/data/h5_files/**/*.h5
+MSPCT1/data_utils/data/
+MSPCT1/data_utils/data/h5_files/
+point2vec_main/.metadata/
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
